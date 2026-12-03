@@ -1,25 +1,25 @@
 class Varda < Formula
   desc "Routes markdown tasks to AI agents (Claude, Codex, Copilot) and tracks their lifecycle"
   homepage "https://github.com/nillebco/varda"
-  version "0.7.0"
+  version "0.7.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/nillebco/varda/releases/download/v0.7.0/varda-aarch64-apple-darwin.tar.xz"
-      sha256 "9ed0e2ea311a48c5029c8b1b0ceb62565c06e5e332d3b1294c5f22e9888a8cdf"
+      url "https://github.com/nillebco/varda/releases/download/v0.7.1/varda-aarch64-apple-darwin.tar.xz"
+      sha256 "d3d0855614e003612eeeeacf44c96efab018b89b3f32a071d616bc26f8bff1ce"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/nillebco/varda/releases/download/v0.7.0/varda-x86_64-apple-darwin.tar.xz"
-      sha256 "1a694775a48e378491450810ad2c8510157cda9b58bc30b9831bfe992735e973"
+      url "https://github.com/nillebco/varda/releases/download/v0.7.1/varda-x86_64-apple-darwin.tar.xz"
+      sha256 "443b92d3b6cc9db0583e7ef3a464c89dca07db305f15659438cc94f0f3315be4"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/nillebco/varda/releases/download/v0.7.0/varda-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "52fe07b35a23b347b85df28316fd9e38a9e9b0056b067d7dac213b450ae48f7e"
+      url "https://github.com/nillebco/varda/releases/download/v0.7.1/varda-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "b4ac5895b231936709ab199e89820da56b3e4767c22a9c8bd9000de203b87b49"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/nillebco/varda/releases/download/v0.7.0/varda-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "8018c560c05444c395acad43a1f55096e65750f428f95bc842bcac6d84f12707"
+      url "https://github.com/nillebco/varda/releases/download/v0.7.1/varda-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "f9e9b9c8573e8848d2d49f7cdb88d517597502c1e04133ad282b7ea38407b4f7"
     end
   end
   license "MIT"
